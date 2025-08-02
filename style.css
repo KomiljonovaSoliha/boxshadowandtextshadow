@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.orqafon {
+    background-image: url("backgroundimg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1, 140px;
+    height: 1024px;
+
+}
+
+.headerContainer {
+    max-width: 1336px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    color: white;
+
+
+}
+
+.project {
+    display: flex;
+    margin-right: 35px;
+    background-color: #009FF5B5;
+    width: 243px;
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px #DAD3FF;
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+
+.topsection {
+    display: flex;
+    margin-right: 463px;
+    text-shadow: 0px 4px 4px black;
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    margin-top: 44px;
+
+
+
+
+}
+
+.logorasm {
+    margin-left: 52px;
+    margin-right: 68px;
+    margin-top: 30px;
+}
+
+.headertext {
+    font-family: 'Roboto';
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    margin-top: 14px;
+
+
+}
+
+select {
+
+    text-shadow: 0px 4px 4px black;
+    border: none;
+    background: none;
+    margin-top: 44px;
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+
+
+
+
+}
+
+.title {
+    margin: 0 auto;
+    border-radius: 50px;
+    width: 604px;
+    height: 103px;
+    background-color: #FFC611;
+    border: 11px solid #5A5555;
+    color: black;
+    padding-top: 30px;
+    padding-left: 49px;
+    margin-top: 205px;
+
+
+
+}
+
+p {
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    text-shadow: 0px 4px 4px #0047FF;
+
+}
+
+.sectionContainer {
+    max-width: 1336px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    gap: 127px;
+    margin-top: 132px;
+}
+
+.vertualtext {
+    width: 361px;
+    height: 67px;
+    background-color: #1F1F1F;
+    text-shadow: 0px 4px 4px #FFC200;
+    text-align: center;
+
+
+
+
+
+}
+
+.card1,
+.card2,
+.card3 {
+    box-shadow: 8px 7px 20px 0px #FFFFFF;
+
+
+}
+
+.pasgiqism {
+    background-color: black;
+    width: 1, 440px;
+    height: 1024px;
+    padding-top: 61px;
+}
+
+.sarlavha {
+    color: #5A5555;
+    text-shadow: 0px 4px 4px #FFFFFF;
+    font-family: 'Roboto';
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 64px;
+    text-align: center;
+
+
+
+
+}
+
+.mainContainer {
+    max-width: 1321px;
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.noname1 {
+    display: flex;
+    gap: 87px;
+    margin-top: 58px;
+
+
+}
+
+.pasgitext {
+    font-family: 'Roboto';
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 27px;
+    color: white;
+    line-height: 100%;
+    text-shadow: none;
+
+
+}
+
+.btn1 {
+    background-color: #535353;
+    width: 278px;
+    height: 61px;
+    box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+    margin-top: 110px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27px;
+    text-shadow: 0px 4px 4px #040404CF;
+    color: white;
+
+
+
+
+
+
+
+
+}
+
+.btn2 {
+    background-color: #FFC200;
+    width: 278px;
+    height: 61px;
+    box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+    margin-top: 110px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27px;
+    text-shadow: 0px 4px 4px #040404CF;
+
+
+}
+
+.noname2 {
+    margin-top: 168px;
+    display: flex;
+    gap: 71px;
+}
+
+footer {
+    background-color: #FFC611;
+    width: 1, 440px;
+    height: 158px;
+    padding-top: 61px;
+}
+
+.footerContainer {
+    max-width: 1306px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    gap: 997px;
+}
+
+.logolar {
+    gap: 34px;
+    display: flex;
+}
